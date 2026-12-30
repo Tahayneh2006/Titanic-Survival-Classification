@@ -23,9 +23,3 @@ To prevent data leakage, all imputation, encoding, and scaling transformers are 
 ### Key Takeaways
 * **Standard Logistic Regression vs. Decision Tree:** Both tied at **80% accuracy**, but Logistic Regression achieved a more balanced recall on survivors (`0.66` vs. `0.56`), giving it the highest overall F1-score (`0.70` for Survived, `0.80` weighted). The Decision Tree favored predicting `Died (0)` (`0.93` recall) at the expense of missing more survivors.
 * **Standard Logistic Regression vs. `LogisticRegressionCV`:** On a small test split (179 rows), a 1% accuracy difference represents just ~2 passengers. While standard Logistic Regression edged out `LogisticRegressionCV` on this specific split (`0.80` vs. `0.79`), `LogisticRegressionCV` achieved slightly higher survivor recall (`0.67`).
-
-## Setup & Usage
-
-1. Clone the repository and install dependencies:
-   ```bash
-   pip install -r requirements.txt
